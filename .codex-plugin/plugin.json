@@ -1,0 +1,15 @@
+{
+  "name": "dot-computer-use-recovery",
+  "version": "0.1.0",
+  "description": "Read-only diagnostics and manually approved recovery for a known Windows Dot Computer Use configuration defect.",
+  "skills": "./skills",
+  "interface": {
+    "displayName": "Dot Computer Use Recovery",
+    "shortDescription": "Diagnose and recover Dot Computer Use on Windows",
+    "longDescription": "Read-only diagnostics and manually approved recovery for a known Windows Dot Computer Use configuration defect.",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ]
+  }
+}
